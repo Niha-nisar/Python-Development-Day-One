@@ -1,0 +1,4 @@
+matplotlib==3.x.x
+numpy==2.x.x
+pandas==2.x.x
+seaborn
